@@ -1,0 +1,29 @@
+# LIV PURE Product Guide
+
+> Independent, affiliate-funded information page about LIV PURE, a plant-based capsule dietary supplement marketed for liver wellness. Not the manufacturer or seller. Facts checked 1 December 2026.
+
+## Key facts
+- Form: capsules taken daily with a large glass of water; capsules per serving are not stated on the official site.
+- Supply: each bottle is sold as a 30-day supply; the capsule count per bottle is not published.
+- Allergens: the seller describes the product as plant-based, vegetarian, soy-free and dairy-free; a full label was not reviewed.
+- No clinical trial of the finished product was found, and per-ingredient amounts are not published on the sales page.
+- Listed ingredients: Silymarin; Betaine; Berberine; Molybdenum; Glutathione; Camellia Sinensis (Green Tea); Resveratrol; Genistein; Chlorogenic Acid; Choline
+- Package prices shown: 2 Bottles $79/bottle (Shipping), 3 Bottles $69/bottle (Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: ClickBank
+
+## Main pages
+- [Home](https://livpure-reviews.vercel.app/): overview and product information
+- [Ingredients](https://livpure-reviews.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://livpure-reviews.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://livpure-reviews.vercel.app/#pricing): package options
+- [FAQ](https://livpure-reviews.vercel.app/#faq): 10 questions
+- [Sources](https://livpure-reviews.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://livpure-reviews.vercel.app/privacy-policy/)
+- [Terms of Use](https://livpure-reviews.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://livpure-reviews.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://livpure-reviews.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://livpure-reviews.vercel.app/shipping-policy/)
+- [Refund Policy](https://livpure-reviews.vercel.app/refund-policy/)
